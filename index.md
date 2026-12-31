@@ -3,7 +3,7 @@ layout: home
 title: Home
 ---
 
-# Assalam-o-Alaikum, main Ahmad hoon
+# Assalam-o-Alaikum, main Sarshar hoon
 
 Welcome to my website. Yahan main apni profile, apne projects aur blog posts share karunga.
 
