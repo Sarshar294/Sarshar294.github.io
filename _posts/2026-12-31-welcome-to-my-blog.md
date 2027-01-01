@@ -7,8 +7,8 @@ categories: [general]
 
 Assalam-o-Alaikum!
 
-Yeh meri pehli blog post hai. Maine apni profile aur blogging ke liye yeh website GitHub Pages par publish ki hai.
+This is my first blog post. I have published this website on GitHub Pages for my profile and blogging.
 
-Aage main yahan web design, apne projects aur jo kuch seekhunga, woh share karunga.
+From now on, I will share web design, my projects, and everything I learn here.
 
-Shukriya parhne ke liye!
+Thank you for reading!
