@@ -3,20 +3,20 @@ layout: home
 title: Home
 ---
 
-# Assalam-o-Alaikum, main Sarshar hoon
+# Assalam-o-Alaikum, I am Sarshar
 
-Welcome to my website. Yahan main apni profile, apne projects aur blog posts share karunga.
+Welcome to my website. Here I share my profile, my projects and my blog posts.
 
-## Mere baare mein
+## About me
 
-- Web design seekh raha hoon
-- Profile aur blogging ke liye apni website bana raha hoon
-- Nayi cheezen seekhna aur share karna pasand hai
+- I am learning web design
+- I am building my own website for my profile and blogging
+- I enjoy learning new things and sharing them
 
-## Meri skills
+## My skills
 
 - HTML
 - CSS
 - Web design
 
-Neeche meri latest blog posts milengi.
+You will find my latest blog posts below.

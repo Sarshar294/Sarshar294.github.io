@@ -6,13 +6,13 @@ permalink: /about/
 
 # About Me
 
-Main Sarshar hoon. Yeh meri personal website hai jahan main apni profile aur blog posts share karta hoon.
+I am Sarshar. This is my personal website, where I share my profile and blog posts.
 
-## Main kya karta hoon
+## What I do
 
 - Web design
 - Blogging
-- Nayi skills seekhna
+- Learning new skills
 
 ## Contact
 
